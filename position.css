@@ -1,0 +1,198 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    /* border: .2rem solid red; */
+}
+header{
+    border: .2rem solid tomato;
+    position: relative;
+}
+.info{
+    color: #e5e7f5;
+    background-color: rgb(22, 24, 141);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: relative;
+    padding-left: 8rem;
+    padding-right: 8rem;
+    padding-top: .4rem;
+    padding-bottom: .4rem;
+}
+.info>marquee{
+    /* border: .2rem solid yellow; */
+    flex:2;
+    margin-right: 2rem;
+}
+.info>form{
+    /* border: .2rem solid red; */
+    display: flex;
+    position: relative;
+    align-items: center;
+    flex:1;
+    /* bottom:0; */
+    /* top:8rem; */
+}
+.info>form>button{
+    position: absolute;
+    right: 0;
+    border: 0;
+}
+.info>form>input[type="search"]{
+    height:2rem;
+    outline: none;
+    width: 100%;
+    padding: .3rem;
+    border-radius: 10%;
+}
+nav{
+    border: .2rem solid yellow;
+    display: flex;
+    justify-content: space-around;
+    position: fixed;
+    right: 0;
+    left: 0;
+    background-color: aqua;
+    /* z-index:-1; */
+}
+nav>img{
+    /* flex: 1; */
+}
+nav>ul{
+    list-style-type: none;
+    border: .2rem solid blue;
+    display: flex;
+    padding: 0 .2rem 0 .2rem;
+    flex: .3;
+    align-items: center;
+    justify-content: space-between;
+}nav>ul>li>a{
+    text-decoration: none;
+    color: #ff5a25;
+}
+section{
+    /* border: .2rem solid blue; */
+    margin: top 3rem;
+    column-rule-color: white;
+    position: relative;
+}
+#banner{
+    position: relative;
+    display: flex;
+    justify-content: space-around;
+
+}
+#banner>img{
+    border: .2rem solid red;
+    display: flex;
+    flex: .1;
+    position: absolute;
+    z-index: -1;
+    object-fit: contain;
+    object-position: center;    
+    width: 250%;
+    /* height: 100%; */
+    object-fit: cover; 
+
+}
+#banner>h3{
+    /* border: .2rem solid red; */
+    color: white;
+    width:25%;
+    position: relative;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: .2rem;
+    text-wrap: wrap;
+    top: 10rem;
+    margin-left: 8rem;
+}
+#paragraph{
+    /* border: .2rem solid red; */
+    position: relative;
+    color: black;
+    width:50%;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: .2rem;
+    text-wrap: wrap;
+    /* top: 1rem; */
+    margin-left: 2rem;
+    margin-right: 20rem;
+    margin-top: 30rem;
+}
+.downbtn{
+    /* border: .2rem solid red; */
+    background-color: #3f51b5;
+    position: relative;
+    color: #ffffff;
+    width: 50%;
+    padding: .4rem;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: .2rem;
+    text-wrap: wrap;
+    margin-left: 50rem;
+    margin-right: 2rem;
+    margin-bottom: 1rem;
+    margin-top: 1rem;
+}
+#header{
+    border: .2rem solid red;
+    background-color: #e9d9ee;
+    display: flex;
+    position: relative;
+    color: #333333;
+    width: 100%;
+    padding: .4rem;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: .2rem;
+    text-wrap: wrap;
+    /* margin-left: 30rem; */
+}
+#container{
+    /* border: .2rem solid brown; */
+     /* background-color: #e9d9ee; */
+    position: relative;
+    color: #333333;
+    width: 100%;
+    padding: .4rem;
+    font-size: larger;
+    font-family: 'Times New Roman', Times, serif;
+    letter-spacing: .2rem;
+    text-wrap: wrap;
+    margin-left: 20rem;
+}
+
+/* section{ */
+    /* border: .2rem solid blue; */
+    /* display: flex; */
+    /* justify-content: space-around; */
+    /* justify-items: center; */
+    /* align-items: center; */
+/* } */
+section{
+  width: 50%; /* Or any specific width */
+  margin: 0 auto; /* 0 for top/bottom margin, auto for left/right */
+}
+.course-container{
+    border: .2rem solid red;
+    display: flex;
+    justify-content: space-between;
+}
+.course-item{
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-between; */
+}
+.control{
+    /* border: .2rem solid rebeccapurple; */
+    background-color: #3f51b5;
+    color: #3f51b5;
+}
+
+

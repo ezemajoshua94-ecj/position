@@ -1,0 +1,23 @@
+table{
+    background-color: red;
+    background: url() no-repeat;
+    height: 30vh;
+    /* font-family: Georgia, 'Times New Roman', Times, serif; */
+    font-size: larger;
+    text-align: center;
+    /* border:  .2rem ridge red; */
+    /* border-top-right: 8%; */
+    /* border-top-left: 20%;  */
+    /* border-bottom-right: 20%; */
+    /* border-bottom-left: 8%; */
+    /* display: flex; */
+    /* flex-direction: column */
+    /* justify-content: space-around; */
+    /* background-color: white; */
+    margin-left: 30rem;
+    margin-right: 2rem;
+    margin-top: 15rem;
+    /* height: 20%; */
+    /* width: 50%; */
+    /* margin: 0 auto;  */
+}
